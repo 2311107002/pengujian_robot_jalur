@@ -1,0 +1,10 @@
+ulang,kendali,titik,jalur_selesai,x_rencana_cm,y_rencana_cm,x_ukur_cm,y_ukur_cm,catatan
+1,PID,1,akhir jalur 1,0,100.0,,,
+1,PID,2,akhir jalur 2,-100.0,100.0,,,
+1,PID,3,akhir jalur 3,-100.0,-100.0,,,
+1,PID,4,akhir jalur 4,0,-100.0,,,
+1,PID,5,akhir jalur 5,0,100.0,,,
+1,PID,6,akhir jalur 6,100.0,100.0,,,
+1,PID,7,akhir jalur 7,100.0,-100.0,,,
+1,PID,8,akhir jalur 8,0,-100.0,,,
+1,PID,9,akhir jalur 9,0,0,,,
